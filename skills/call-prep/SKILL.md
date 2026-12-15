@@ -21,7 +21,7 @@ Only read. Never send, reply, draft, accept, decline or change anything.
 2. **The account:** if the CSM's CRM or CS platform is connected, the account's health exactly as that system shows it, renewal date, Priority from the account-priority skill with its drivers, and open CTAs, tasks or tickets. Only accounts assigned to the CSM.
 3. **Mail:** the last 30 days of mail with the account's domain, sent and received. In Gmail: `(from:<domain> OR to:<domain>) newer_than:30d -in:drafts`. In Outlook, search all folders except Drafts.
 4. **The last call:** the last recap or timeline entry in the CRM, or the last meeting summary in Zoom, their call recorder or Drive, if connected.
-5. **If connected:** recent Slack or Teams messages that name the account, open support tickets for the account, and 30 days of product usage.
+5. **If connected:** recent Slack or Teams messages that name the account, open support tickets and open bugs that mention the account, and 30 days of product usage.
 
 If a source can't be read, say so in one line and prep from the rest.
 

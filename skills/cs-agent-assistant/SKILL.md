@@ -54,6 +54,17 @@ When the CSM asks what tickets are open for a customer, or a skill needs them, r
 
 Open means not solved or closed: new, open, pending and on-hold count. List each with its number, subject, priority, how many days it has been open and who raised it. Say which help desk you read and how the ticket was matched. A ticket for a company that isn't one of the CSM's accounts is left out. No match is not proof that nothing is open, so say how you matched. Open tickets add priority points as the account-priority skill describes.
 
+## Open bugs and product docs
+
+When the CSM asks what bugs or engineering issues affect a customer, or a skill needs them, read them read-only from what they have connected:
+
+- **Jira** (through the Atlassian connector): find the site's cloudId, then search with JQL such as `issuetype = Bug AND statusCategory != Done ORDER BY updated DESC`. If the project has no Bug type, use `statusCategory != Done` and call them issues.
+- **Linear:** open issues, meaning not completed and not canceled.
+
+Engineering tools rarely link an issue to a customer record, so match an issue to the account when its title, labels, components or description name the account as a whole word, or one of the account's email domains. Say how each one was matched, because a match by name can be wrong and a missing match is not proof that nothing is open. List each with its key, title, status and priority. Bugs don't add priority points.
+
+When the CSM asks how a feature works, or needs a help article, release note or internal doc for a customer, search the docs apps they have connected, such as Confluence, Notion or Google Drive, and name the page you used. If none is connected, say so and answer from what you know, marked as general.
+
 ## Product usage
 
 When the CSM connects a product usage app, read usage for their accounts only, read-only:

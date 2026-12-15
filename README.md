@@ -33,6 +33,8 @@ Every run uses your own Claude usage. The hourly watch uses the most, and it doe
 - Optional: Slack or Microsoft Teams
 - Optional, for automatic recaps: Zoom for Claude (meeting summary or Smart Recording on; your Zoom admin may need to approve the app) a call recorder (Fathom, Fireflies, Granola, Otter.ai or Read AI), or Google Meet transcripts in Google Drive
 - Optional: Zendesk or Intercom, to see each account's open support tickets (read-only)
+- Optional: Jira (through Atlassian) or Linear, to see open bugs that mention each account (read-only)
+- Optional: Confluence, Notion or Google Drive, so chat can answer from your product docs
 - Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only; never part of health, but a big drop raises an account's priority)
 - Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight, HubSpot, Salesforce and Dynamics 365 also show renewals and open work (CTAs, tickets or cases). Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify and Close show account names and health for now.
 

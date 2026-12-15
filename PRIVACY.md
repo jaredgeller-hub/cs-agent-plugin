@@ -19,6 +19,7 @@ When you use CS Agent, Claude reads data through the connectors you have added t
 - meeting transcripts and summaries, if you connect Zoom, a call recorder such as Fathom or Fireflies, or another tool that stores them
 - product usage for your accounts, if you connect Pendo or PostHog
 - open support tickets for your accounts, if you connect Zendesk or Intercom
+- open bugs or issues that mention your accounts, if you connect Jira or Linear
 
 The scheduled tasks you turn on (morning digest, midday check, end-of-day summary and background watch) read the same sources, on the schedule you choose, and save what they write only to your own copy of the CS Agent page.
 

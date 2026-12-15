@@ -40,6 +40,8 @@ If their company uses Pendo or PostHog, they can add that connector in Claude an
 
 If their support team uses Zendesk or Intercom, they can add that connector in Claude and choose it on the page under Settings, Support tickets. CS Agent then shows each account's open tickets, read-only. Zendesk's connector is in early access, so a Zendesk admin may need to turn it on in Admin Center under AI, then External AI. HubSpot tickets show without this step when HubSpot is their CRM.
 
+If their engineering team uses Jira or Linear, they can add the Atlassian or Linear connector in Claude and choose it on the page under Settings, Bugs. CS Agent then shows the open bugs or issues that mention each account by name or email domain, read-only. For product docs in Confluence, Notion or Google Drive, they connect that app and ask in a Claude chat.
+
 ## 3. Add their CRM or CS platform
 
 In Claude's connectors directory, they add the one their team uses and sign in as themselves. CS Agent only reads from it.
