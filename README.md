@@ -57,7 +57,7 @@ Three prompts to start with:
 
 CS Agent never calculates a health score. Health comes from one source, the health score in your CS platform or CRM, and it's shown exactly as that system has it.
 
-What CS Agent does calculate is priority: where to spend your time. Each account gets points for an upcoming renewal (up to 30), customer silence (up to 30), health your system marks red or yellow (up to 20) and open high or medium priority tickets (up to 20). 60 or more is At risk, 30 or more is Watch. The full rules are in `skills/account-priority/SKILL.md`.
+What CS Agent does calculate is priority: where to spend your time. Each account gets points for an upcoming renewal (up to 30), customer silence (up to 30), a drop in product usage (up to 20), health your system marks red or yellow (up to 20) and open high or medium priority tickets (up to 20). 60 or more is At risk, 30 or more is Watch. The full rules are in `skills/account-priority/SKILL.md`.
 
 ## Your data
 
