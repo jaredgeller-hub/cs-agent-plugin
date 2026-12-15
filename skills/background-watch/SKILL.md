@@ -25,7 +25,7 @@ Read the two page documents first (see "Saving to the CS Agent page"). Look only
 
 1. From the CSM's calendar, find customer calls that ended in that window. A customer call has a guest from outside the CSM's company, or an account of theirs on it.
 2. For each, look for its transcript or meeting summary:
-   - **Zoom**, if connected: find the meeting by its time and title, then read its transcript or AI summary. Only meetings the CSM hosted or that were shared with them.
+   - **Zoom**, if connected (Zoom for Claude): use the meeting ID in the calendar invite's Zoom link if there is one, or find the meeting with `search_meetings` by its time and title. Then read its AI summary, next steps and transcript with `get_meeting_assets`, or the recording's transcript with `get_recording_resource`. Only meetings the CSM hosted or that were shared with them. If Zoom has no notes yet, try again on the next run, up to 4 hours after the call.
    - **Google Drive**, if connected: Google Meet saves a transcript as a doc named after the meeting, in the meeting organizer's Drive. Match it by title and date.
    - **Microsoft Teams**, if connected and it offers the transcript.
 3. If there's no transcript yet, skip the call. A later run picks it up, up to 3 hours after the call ends. After that, the page asks the CSM for notes instead.
