@@ -41,7 +41,7 @@ claude plugin install cs-agent@jaredgeller
 
 Then start a new chat and say **"Set up CS Agent."** The setup skill walks you through the rest, including your own copy of the CS Agent page:
 
-CS Agent page: INSTALL_PAGE_URL
+CS Agent page: https://claude.ai/artifact/NkqbbBy2J4H5j6b8FDtH9h
 
 ## Try it
 
