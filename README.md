@@ -32,6 +32,7 @@ Every run uses your own Claude usage. The hourly watch uses the most, and it doe
 - Gmail and Google Calendar, or Outlook mail and calendar through Microsoft 365 (a work or school account; your Microsoft admin approves the connector once)
 - Optional: Slack or Microsoft Teams
 - Optional, for automatic recaps: Zoom for Claude (meeting summary or Smart Recording on; your Zoom admin may need to approve the app) or Google Meet transcripts in Google Drive
+- Optional: Zendesk or Intercom, to see each account's open support tickets (read-only)
 - Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only; never part of health, but a big drop raises an account's priority)
 - Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight and HubSpot also show renewals and open work. Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally and Clarify show account names and health for now.
 

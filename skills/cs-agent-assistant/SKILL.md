@@ -41,6 +41,17 @@ Reuse the matching the CSM's company has already done before matching anything y
 2. **By email:** otherwise match a ticket's or email's sender to the account's contacts, then fall back to the email domain. An account's domain comes from its domain or website field in the CRM, or one the CSM added on the page. Shared mail domains such as gmail.com or outlook.com, and the CSM's own company domain, never stand for an account.
 3. **Corrections:** if the CSM says a match is wrong, use their correction for the rest of the conversation.
 
+## Open support tickets
+
+When the CSM asks what tickets are open for a customer, or a skill needs them, read them read-only from what they have connected:
+
+- **Zendesk** (Zendesk MCP Bridge): search with `type:ticket status<solved`, then match each ticket's organization to the account by the organization's email domains or name. Zendesk's connector is in early access, so a Zendesk admin may need to turn it on first.
+- **Intercom:** open conversations, matched by the customer's company or email domain.
+- **HubSpot:** tickets associated with the company, in any stage but closed.
+- **A CS platform:** tickets synced into it, such as Gainsight's Zendesk connector, are already on the right account.
+
+Open means not solved or closed: new, open, pending and on-hold count. List each with its number, subject, priority, how many days it has been open and who raised it. Say which help desk you read and how the ticket was matched. A ticket for a company that isn't one of the CSM's accounts is left out. No match is not proof that nothing is open, so say how you matched. Open tickets add priority points as the account-priority skill describes.
+
 ## Product usage
 
 When the CSM connects a product usage app, read usage for their accounts only, read-only:

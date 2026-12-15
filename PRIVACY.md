@@ -18,6 +18,7 @@ When you use CS Agent, Claude reads data through the connectors you have added t
 - files in Google Drive that name your accounts, if you connect it
 - meeting transcripts and summaries, if you connect Zoom or a tool that stores them
 - product usage for your accounts, if you connect Pendo or PostHog
+- open support tickets for your accounts, if you connect Zendesk or Intercom
 
 The scheduled tasks you turn on (morning digest, midday check, end-of-day summary and background watch) read the same sources, on the schedule you choose, and save what they write only to your own copy of the CS Agent page.
 
