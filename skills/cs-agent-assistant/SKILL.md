@@ -42,7 +42,7 @@ When the CSM connects a product usage app, read usage for their accounts only, r
 - **PostHog:** usage from people whose email is at the account's domain, for the last 30 days, with the 30 days before for comparison. It needs an email on each person in PostHog.
 - **Amplitude or Mixpanel:** you can explore them when the CSM asks, but their connectors don't group usage by customer account in a standard way. Say which property or group you used, and that it may not match their CRM accounts exactly.
 
-Show usage with its source and time span, such as "12 active users, 4,310 events in the last 30 days (PostHog)". A change of 20% or more from the 30 days before is worth a line. Usage is never health and adds no priority points. No usage found means no match, not proof that the customer stopped using the product.
+Show usage with its source and time span, such as "12 active users, 4,310 events in the last 30 days (PostHog)". A change of 20% or more from the 30 days before is worth a line. Usage is never health. It adds priority points as the account-priority skill describes. No usage found means no match, not proof that the customer stopped using the product.
 
 ## Drafts and approval
 

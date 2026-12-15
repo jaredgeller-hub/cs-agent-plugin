@@ -21,7 +21,7 @@ This plugin carries CS Agent's know-how into Claude. It has no server, no code a
 - A paid Claude plan: Pro, Max, Ultra, Team or Enterprise
 - Gmail and Google Calendar, or Outlook mail and calendar through Microsoft 365 (a work or school account; your Microsoft admin approves the connector once)
 - Optional: Slack or Microsoft Teams
-- Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only, never part of health or priority)
+- Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only; never part of health, but a big drop raises an account's priority)
 - Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight and HubSpot also show renewals and open work. Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally and Clarify show account names and health for now.
 
 On Team and Enterprise plans, your admin needs artifacts, connectors in artifacts and scheduled tasks turned on.

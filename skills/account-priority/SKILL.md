@@ -31,12 +31,15 @@ Start each account at 0 and add points. Each line adds points once.
 | No reply from the customer for more than 14 days | 30 |
 | No reply from the customer for 8 to 14 days | 20 |
 | No reply from the customer for 4 to 7 days | 10 |
+| No product use in more than 14 days (Pendo or PostHog) | 20 |
+| Otherwise, product usage down 50% or more from the 30 days before | 20 |
+| Otherwise, product usage down 20% to 49% from the 30 days before | 10 |
 | Health is red in their CS platform or CRM | 20 |
 | Health is yellow in their CS platform or CRM | 10 |
 | One or more high or urgent priority open tickets or follow-ups | 20 |
 | Otherwise, one or more medium priority open tickets or follow-ups | 10 |
 
-Product usage from Pendo or PostHog is shown beside the account as context. It adds no points, so the ranking stays the same whether or not a usage app is connected.
+Product usage comes from Pendo or PostHog, when the CSM connects one, and only for accounts matched there. It never changes health. An account with no usage matched gets no usage points, because no match doesn't prove the customer stopped using the product. Usage down means events in the last 30 days compared with the 30 days before.
 
 "No reply from the customer" means the CSM, or someone on the CSM's team, wrote to a contact at the account and that contact hasn't written back. Count the days since the CSM's last unanswered message. On the CS Agent page this comes from the CSM's own mail: for up to 25 accounts with an email domain, it looks at the last 60 days of mail to and from that domain. The page keeps only the domain and the day count, never the mail. Without a domain, an account gets no silence points.
 
@@ -54,6 +57,7 @@ Every score comes with the plain reasons behind it, in this order, so the CSM ca
 
 - "Renewal in N days" (when under 90 days)
 - "No email reply in N days" (when more than 3 days)
+- "No product use in N days (Pendo)" or "Product usage down N% (PostHog)"
 - "Health <value> in <source>", such as "Health 40 (Poor) in Gainsight", when health is red or yellow
 - "N high-priority open tickets"
 
