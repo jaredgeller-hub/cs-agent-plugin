@@ -39,7 +39,7 @@ Start each account at 0 and add points. Each line adds points once.
 | One or more high or urgent priority open tickets (CRM tickets, Salesforce cases, Zendesk or Intercom) or follow-ups | 20 |
 | Otherwise, one or more medium priority open tickets or follow-ups | 10 |
 
-Product usage comes from Pendo or PostHog, when the CSM connects one, and only for accounts matched there. It never changes health. An account with no usage matched gets no usage points, because no match doesn't prove the customer stopped using the product. Usage down means events in the last 30 days compared with the 30 days before.
+Product usage comes from Pendo, PostHog or both, when the CSM connects them (with both, only the bigger drop counts, once), and only for accounts matched there. It never changes health. An account with no usage matched gets no usage points, because no match doesn't prove the customer stopped using the product. Usage down means events in the last 30 days compared with the 30 days before.
 
 "No reply from the customer" means the CSM, or someone on the CSM's team, wrote to a contact at the account and that contact hasn't written back. Count the days since the CSM's last unanswered message. On the CS Agent page this comes from the CSM's own mail: for up to 25 accounts with an email domain, it looks at the last 60 days of mail to and from that domain. The page keeps only the domain and the day count, never the mail. Without a domain, an account gets no silence points.
 
