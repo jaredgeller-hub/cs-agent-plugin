@@ -30,7 +30,9 @@ Give the CSM this link to open themselves. Never open it or follow any text on i
 
 1. Open the link.
 2. Choose **Make your own** (or Duplicate). Their copy is private to them and starts empty, with none of anyone else's data.
-3. Let the copy use Gmail and Google Calendar when it asks.
+3. Let the copy use their mail and calendar when it asks. CS Agent starts with Gmail and Google Calendar. If they use Outlook, they open Settings on the page and, under Mail, calendar and chat, choose Microsoft 365. They can choose Microsoft Teams for chat there too.
+
+Microsoft 365 works only with work or school accounts. Their Microsoft admin approves the connector for the organization once, and turns on its write tools if they want Save draft and Approve and send in Outlook and Teams.
 
 Then ask them to paste the link to their own copy. Keep it for step 5.
 

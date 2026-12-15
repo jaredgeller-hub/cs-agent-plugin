@@ -17,7 +17,7 @@ The digest is the CSM's first look at the day: which accounts need them, which c
 
 ## What to read
 
-1. **Mail:** the CSM's inbox from the last day, or the last three days on a Monday. Skip promotions, social and forum mail. In Gmail that is `in:inbox newer_than:1d -category:promotions -category:social -category:forums`.
+1. **Mail:** the CSM's inbox from the last day, or the last three days on a Monday. Skip promotions, social and forum mail. In Gmail that is `in:inbox newer_than:1d -category:promotions -category:social -category:forums`. In Outlook (Microsoft 365), read the Inbox folder only, never Junk, Sent Items or Drafts.
 2. **Calendar:** today's events from midnight to midnight in the CSM's time zone, and customer calls for the rest of the week.
 3. **CRM or CS platform:** if connected, the CSM's accounts with health, renewal date and open tickets, CTAs or tasks.
 
