@@ -34,6 +34,16 @@ Reuse the matching the CSM's company has already done before matching anything y
 2. **By email:** otherwise match a ticket's or email's sender to the account's contacts, then fall back to the email domain. An account's domain comes from its domain or website field in the CRM, or one the CSM added on the page. Shared mail domains such as gmail.com or outlook.com, and the CSM's own company domain, never stand for an account.
 3. **Corrections:** if the CSM says a match is wrong, use their correction for the rest of the conversation.
 
+## Product usage
+
+When the CSM connects a product usage app, read usage for their accounts only, read-only:
+
+- **Pendo:** usage grouped by Pendo account for the last 30 days (active visitors, events, days active, minutes, last visit). Match a Pendo account to a CRM account by account ID first, then by domain, then by company name.
+- **PostHog:** usage from people whose email is at the account's domain, for the last 30 days, with the 30 days before for comparison. It needs an email on each person in PostHog.
+- **Amplitude or Mixpanel:** you can explore them when the CSM asks, but their connectors don't group usage by customer account in a standard way. Say which property or group you used, and that it may not match their CRM accounts exactly.
+
+Show usage with its source and time span, such as "12 active users, 4,310 events in the last 30 days (PostHog)". A change of 20% or more from the 30 days before is worth a line. Usage is never health and adds no priority points. No usage found means no match, not proof that the customer stopped using the product.
+
 ## Drafts and approval
 
 - Every email, Slack or Teams message and CRM change starts as a draft the CSM can read and edit. Show the whole draft and every recipient.

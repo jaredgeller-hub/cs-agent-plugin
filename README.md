@@ -21,6 +21,7 @@ This plugin carries CS Agent's know-how into Claude. It has no server, no code a
 - A paid Claude plan: Pro, Max, Ultra, Team or Enterprise
 - Gmail and Google Calendar, or Outlook mail and calendar through Microsoft 365 (a work or school account; your Microsoft admin approves the connector once)
 - Optional: Slack or Microsoft Teams
+- Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only, never part of health or priority)
 - Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight and HubSpot also show renewals and open work. Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally and Clarify show account names and health for now.
 
 On Team and Enterprise plans, your admin needs artifacts, connectors in artifacts and scheduled tasks turned on.
@@ -60,7 +61,7 @@ What CS Agent does calculate is priority: where to spend your time. Each account
 
 ## Your data
 
-- **What it reads:** only what your own connectors return to Claude, signed in as you: your mail, your calendar, your CRM or CS platform, and meeting transcripts if you connect them. It only shows accounts assigned to you, and shows nothing if it can't confirm which those are.
+- **What it reads:** only what your own connectors return to Claude, signed in as you: your mail, your calendar, your CRM or CS platform, your product usage app, and meeting transcripts if you connect them. It only shows accounts assigned to you, and shows nothing if it can't confirm which those are.
 - **What it sends:** nothing on its own. Every email, Slack or Teams message and CRM change is a draft until you approve it. Save draft puts an email in your Gmail or Outlook drafts and copies a chat message for you to paste. If you turn on "Let CS Agent write and send on your behalf", Approve and send sends it through your own connector, as you.
 - **Where it's kept:** in your own Claude account and your own copy of the CS Agent page. The plugin's author never sees or receives your data. There is no CS Agent server.
 - **Who it's for:** people at work, 18 and older.

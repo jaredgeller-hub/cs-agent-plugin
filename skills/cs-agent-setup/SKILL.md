@@ -36,6 +36,8 @@ Microsoft 365 works only with work or school accounts. Their Microsoft admin app
 
 Then ask them to paste the link to their own copy. Keep it for step 5.
 
+If their company uses Pendo or PostHog, they can add that connector in Claude and choose it on the page under Settings, Product usage. CS Agent then shows 30 days of usage on each account, read-only.
+
 ## 3. Add their CRM or CS platform
 
 In Claude's connectors directory, they add the one their team uses and sign in as themselves. CS Agent only reads from it.
