@@ -48,6 +48,7 @@ When the CSM asks what tickets are open for a customer, or a skill needs them, r
 - **Zendesk** (Zendesk MCP Bridge): search with `type:ticket status<solved`, then match each ticket's organization to the account by the organization's email domains or name. Zendesk's connector is in early access, so a Zendesk admin may need to turn it on first.
 - **Intercom:** open conversations, matched by the customer's company or email domain.
 - **HubSpot:** tickets associated with the company, in any stage but closed.
+- **Salesforce:** open cases on the account (cases that aren't closed), read with a SOQL query through the read-only call.
 - **A CS platform:** tickets synced into it, such as Gainsight's Zendesk connector, are already on the right account.
 
 Open means not solved or closed: new, open, pending and on-hold count. List each with its number, subject, priority, how many days it has been open and who raised it. Say which help desk you read and how the ticket was matched. A ticket for a company that isn't one of the CSM's accounts is left out. No match is not proof that nothing is open, so say how you matched. Open tickets add priority points as the account-priority skill describes.

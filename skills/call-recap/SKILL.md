@@ -42,7 +42,7 @@ No meeting logistics. No invented details: if the transcript is unclear about so
 
 **Timeline entry**
 
-One paragraph for the CRM timeline. Third person, past tense, dense. Attendees, topics, decisions and next steps, with who owns each. No bullet lists. Under 120 words. Use the CRM's own word for follow-ups: CTAs in Gainsight, tasks or tickets in HubSpot.
+One paragraph for the CRM timeline. Third person, past tense, dense. Attendees, topics, decisions and next steps, with who owns each. No bullet lists. Under 120 words. Use the CRM's own word for follow-ups: CTAs in Gainsight, tasks or tickets in HubSpot, tasks or cases in Salesforce.
 
 **Follow-up email (only if the CSM wants one)**
 

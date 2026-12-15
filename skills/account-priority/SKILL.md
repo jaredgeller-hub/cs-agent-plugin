@@ -36,7 +36,7 @@ Start each account at 0 and add points. Each line adds points once.
 | Otherwise, product usage down 20% to 49% from the 30 days before | 10 |
 | Health is red in their CS platform or CRM | 20 |
 | Health is yellow in their CS platform or CRM | 10 |
-| One or more high or urgent priority open tickets (CRM, Zendesk or Intercom) or follow-ups | 20 |
+| One or more high or urgent priority open tickets (CRM tickets, Salesforce cases, Zendesk or Intercom) or follow-ups | 20 |
 | Otherwise, one or more medium priority open tickets or follow-ups | 10 |
 
 Product usage comes from Pendo or PostHog, when the CSM connects one, and only for accounts matched there. It never changes health. An account with no usage matched gets no usage points, because no match doesn't prove the customer stopped using the product. Usage down means events in the last 30 days compared with the 30 days before.
@@ -87,3 +87,5 @@ The one-line focus for the day is, in order:
 4. With nothing At risk and no calls: "A quiet day. Good time to get ahead on renewals."
 
 These rules match CS Agent's open-source app, where they live in its signal detector, so a CSM moving between the app and Claude sees the same ranking.
+
+In Salesforce, the renewal date is the close date of the nearest open opportunity whose type or name says renewal. Other open opportunities, like new business or upsells, aren't renewals and add no points.
