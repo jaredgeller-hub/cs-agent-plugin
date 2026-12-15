@@ -4,6 +4,8 @@ A customer success assistant, by a CSM for CSMs.
 
 CS Agent tells you which of your accounts need you today, preps you before customer calls, drafts your call recaps, and checks in at the start, middle and end of your day, all from your own mail, calendar and CRM. It drafts. You approve. Always. Nothing goes to a customer, a teammate or your CRM until you say so.
 
+**[See the demo](https://claude.ai/artifact/GEStSecnNo2M8kUAosvKAz)**: click through a CSM's day with made-up accounts. Nothing to install, and nothing connects to your apps.
+
 This plugin carries CS Agent's know-how into Claude. It has no server, no code and no account of its own. It runs in your own Claude account, with your own connectors.
 
 ## What it does
