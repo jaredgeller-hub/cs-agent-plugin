@@ -1,0 +1,15 @@
+{
+  "name": "jaredgeller",
+  "owner": {
+    "name": "Jared Geller",
+    "url": "https://jared-geller.com"
+  },
+  "description": "Customer success plugins by Jared Geller.",
+  "plugins": [
+    {
+      "name": "cs-agent",
+      "source": "./",
+      "description": "A customer success assistant, by a CSM for CSMs. Ranks your accounts, writes your morning digest and drafts call recaps. It drafts. You approve. Always."
+    }
+  ]
+}

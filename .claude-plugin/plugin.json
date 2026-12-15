@@ -1,0 +1,16 @@
+{
+  "name": "cs-agent",
+  "displayName": "CS Agent",
+  "version": "0.1.0",
+  "description": "A customer success assistant, by a CSM for CSMs. Ranks your accounts, writes your weekday morning digest and drafts call recaps from your own mail, calendar and CRM. It drafts. You approve. Always.",
+  "author": {
+    "name": "Jared Geller",
+    "url": "https://jared-geller.com"
+  },
+  "homepage": "https://github.com/jaredgeller-hub/cs-agent-plugin",
+  "repository": "https://github.com/jaredgeller-hub/cs-agent-plugin",
+  "license": "MIT",
+  "keywords": ["customer-success", "csm", "account-health", "morning-digest", "call-recap"],
+  "supportUrl": "https://github.com/jaredgeller-hub/cs-agent-plugin/issues",
+  "privacyPolicyUrl": "https://github.com/jaredgeller-hub/cs-agent-plugin/blob/main/PRIVACY.md"
+}
