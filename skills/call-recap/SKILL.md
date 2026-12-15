@@ -44,6 +44,10 @@ No meeting logistics. No invented details: if the transcript is unclear about so
 
 One paragraph for the CRM timeline. Third person, past tense, dense. Attendees, topics, decisions and next steps, with who owns each. No bullet lists. Under 120 words. Use the CRM's own word for follow-ups: CTAs in Gainsight, tasks or tickets in HubSpot, tasks or cases in Salesforce.
 
+**Deal change (HubSpot only, only if the call clearly changed one)**
+
+If the account has HubSpot deals and the call clearly changed one's stage, amount or close date, draft that one change: the deal's name and only the fields that change. Otherwise leave it out.
+
 **Follow-up email (only if the CSM wants one)**
 
 In the CSM's own first-person voice, signed with their first name:

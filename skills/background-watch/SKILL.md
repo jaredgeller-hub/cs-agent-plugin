@@ -38,11 +38,11 @@ Skip any call that already has a recap item on the page with the same id.
 
 A nudge is one or two plain lines about something new that the CSM would want to know before they next open their mail or CRM. Look for, in what's connected:
 
-- **Mail:** customer mail waiting more than 4 working hours for a reply, or an escalation, a cancellation or renewal question, or a new executive on a thread.
+- **Mail:** customer mail waiting more than 4 working hours for a reply, or an escalation, a cancellation or renewal question, or a new executive on a thread, or anyone at an account's domain writing for the first time in the last 14 days (with HubSpot, only if they aren't already a contact).
 - **Slack or Teams:** messages that mention the CSM or name one of their accounts, in channels the CSM is in and their own direct messages.
 - **Drive:** a file shared with the CSM, or changed by someone else, that names one of their accounts.
 - **Zoom:** a meeting summary that lists next steps for the CSM.
-- **CRM or CS platform:** a CTA, task or ticket that became overdue, health that the system now shows red, or an account that moved into At risk with the account-priority skill.
+- **CRM or CS platform:** a CTA, task or ticket that became overdue, health that the system now shows a worse color than 7 to 30 days ago, or 10 or more points lower, or an account that moved into At risk with the account-priority skill.
 - **Product usage:** an account newly flagged by the usage rules in the account-priority skill.
 
 At most 5 new nudges per run, most important first. Say what happened, who it's about and what the CSM might do, in their own terms: "Acme: Pat asked in Slack whether SSO is on the roadmap. No one has answered." Don't repeat a nudge that's already on the page. If nothing new, add none.
