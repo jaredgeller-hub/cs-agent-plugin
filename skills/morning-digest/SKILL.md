@@ -25,14 +25,14 @@ If a source can't be read, write the digest from the rest and name the missing s
 
 ## How to rank
 
-Score and band every account with the account-scoring skill. Use its "where to start today" line.
+Rank every account with the account-priority skill, and show health only as their CS platform or CRM gives it. Use its "where to start today" line.
 
 ## Layout
 
 Plain text, no markdown, under 2,000 characters, in this order:
 
 1. "Good morning, <first name>." and the one-line focus for the day.
-2. **Urgent today:** each At risk account with its score and top two drivers; each customer call today with its time, the account and its band; each overdue follow-up with how many days overdue. If none, "Nothing urgent."
+2. **Urgent today:** each At risk account with its priority score and top two drivers; each customer call today with its time, the account and its band; each overdue follow-up with how many days overdue. If none, "Nothing urgent."
 3. **This week:** Watch accounts with their drivers and their next call if one is booked, and follow-ups due within seven days. If none, "Nothing this week."
 4. **Mail that needs you:** up to five threads that need a reply or a decision: who, what they want, and by when if they said.
 5. **The week ahead:** one line per day with customer calls.

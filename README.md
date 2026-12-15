@@ -11,7 +11,7 @@ This plugin carries CS Agent's know-how into Claude. It has no server, no code a
 | Skill | What you get |
 | --- | --- |
 | `cs-agent-setup` | A ten-minute walkthrough: your own copy of the CS Agent page, your connectors, and your weekday digest |
-| `account-scoring` | One ranking of your accounts, At risk, Watch or On track, with the reasons behind each |
+| `account-priority` | One priority ranking of your accounts, At risk, Watch or On track, with the reasons behind each. Health always comes from your CS platform or CRM |
 | `morning-digest` | A short weekday digest: urgent accounts, today's calls, overdue follow-ups, mail that needs you |
 | `call-recap` | A recap, a CRM timeline entry and a follow-up email, drafted from a transcript or your notes |
 | `cs-agent-assistant` | Answers about your accounts in plain language, and drafts that wait for your approval |
@@ -20,7 +20,7 @@ This plugin carries CS Agent's know-how into Claude. It has no server, no code a
 
 - A paid Claude plan: Pro, Max, Ultra, Team or Enterprise
 - Gmail and Google Calendar
-- Optional: your CRM or CS platform in Claude's connectors directory. Gainsight and HubSpot show health, renewals and open work. Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally and Clarify show your account names for now.
+- Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight and HubSpot also show renewals and open work. Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally and Clarify show account names and health for now.
 
 On Team and Enterprise plans, your admin needs artifacts, connectors in artifacts and scheduled tasks turned on.
 
@@ -53,7 +53,9 @@ Three prompts to start with:
 
 ## How it ranks your accounts
 
-Each account gets points for an upcoming renewal (up to 30), customer silence (up to 30), CRM health (up to 20) and open high or medium priority tickets (up to 20). 60 or more is At risk, 30 or more is Watch. The full rules are in `skills/account-scoring/SKILL.md`, and they match CS Agent's open-source app.
+CS Agent never calculates a health score. Health comes from one source, the health score in your CS platform or CRM, and it's shown exactly as that system has it.
+
+What CS Agent does calculate is priority: where to spend your time. Each account gets points for an upcoming renewal (up to 30), customer silence (up to 30), health your system marks red or yellow (up to 20) and open high or medium priority tickets (up to 20). 60 or more is At risk, 30 or more is Watch. The full rules are in `skills/account-priority/SKILL.md`.
 
 ## Your data
 

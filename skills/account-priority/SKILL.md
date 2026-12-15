@@ -1,11 +1,21 @@
 ---
-name: account-scoring
-description: CS Agent's urgency rules for ranking a CSM's accounts (renewal timing, customer silence, CRM health, open tickets) into At risk, Watch and On track. Use whenever CS Agent ranks accounts, writes a digest, or answers which accounts need the CSM most.
+name: account-priority
+description: CS Agent's priority rules for ranking a CSM's accounts (renewal timing, customer silence, the health their own CRM or CS platform shows, open tickets) into At risk, Watch and On track, and the rule that health always comes from that one source, never from a calculation. Use whenever CS Agent shows health, ranks accounts, writes a digest, or answers which accounts need the CSM most.
 ---
 
-# Account scoring
+# Account priority
 
 CS Agent ranks accounts the same way everywhere: in the morning digest, in chat, and on the CS Agent page. Use these rules exactly, so a CSM never sees two different rankings for the same day.
+
+Priority is CS Agent's own ranking of where the CSM should spend time. It is not a health score, and you never call it one.
+
+## Health comes from one source
+
+An account's health comes from a single place: the health score in the team's CS platform (such as Gainsight, Vitally or Planhat), or in their CRM when they keep it there (such as a HubSpot health score property). Use the field the CSM confirmed on the CS Agent page, or ask them once which field holds it.
+
+- Show health exactly as that system has it, in its own words, with its source: "Current Score 72, Good (Gainsight)" or "Health status: At-risk (HubSpot)".
+- Never calculate, estimate, convert or adjust a health score. Never build one from NPS, CSAT, product usage, billing, tickets or email, and never let that data change the health you show. That data can add priority points or context only.
+- If their system has no health score, say so. Never make one up.
 
 Score only the accounts assigned to the CSM, as the cs-agent-assistant skill describes. Never score accounts you can't confirm are theirs.
 
@@ -21,8 +31,8 @@ Start each account at 0 and add points. Each line adds points once.
 | No reply from the customer for more than 14 days | 30 |
 | No reply from the customer for 8 to 14 days | 20 |
 | No reply from the customer for 4 to 7 days | 10 |
-| CRM health is red | 20 |
-| CRM health is yellow | 10 |
+| Health is red in their CS platform or CRM | 20 |
+| Health is yellow in their CS platform or CRM | 10 |
 | One or more high or urgent priority open tickets or follow-ups | 20 |
 | Otherwise, one or more medium priority open tickets or follow-ups | 10 |
 
@@ -42,14 +52,12 @@ Every score comes with the plain reasons behind it, in this order, so the CSM ca
 
 - "Renewal in N days" (when under 90 days)
 - "No email reply in N days" (when more than 3 days)
-- "Health score declining (red)" or "Health score concerning (yellow)"
+- "Health <value> in <source>", such as "Health 40 (Poor) in Gainsight", when health is red or yellow
 - "N high-priority open tickets"
 
-## Health in each app's own words
+## Red, yellow or green
 
-Use the health color or status the CRM itself gives: a Gainsight score color, a HubSpot health property, a Vitally or Planhat status. Show it in the app's own words with its source, such as "Overall Score 72 (Gainsight)" or "Health: Green (Planhat)".
-
-Never convert one app's number into another scale. If the app gives only a number with no color or status, add no health points and show the number with its source.
+Health adds priority points only when the source itself marks it: its own color (such as a Gainsight scorecard color), or its own label that plainly means red, yellow or green (such as Poor, At risk, Average, Needs attention, Good, Healthy). If it gives only a number with no color or label, add no health points and show the number with its source. Never turn a number into a color yourself.
 
 ## Missing data
 
@@ -68,7 +76,7 @@ Give each At risk or Watch account one suggested next step, taken from its stron
 The one-line focus for the day is, in order:
 
 1. An At risk account the CSM meets today: "<Account> is your top priority today (renews in N days)."
-2. Otherwise the highest-scoring account: "Start with <Account>."
+2. Otherwise the highest-priority account: "Start with <Account>."
 3. With nothing At risk and calls today: "Nothing is on fire. Your calls are the main event today."
 4. With nothing At risk and no calls: "A quiet day. Good time to get ahead on renewals."
 

@@ -39,7 +39,9 @@ Then ask them to paste the link to their own copy. Keep it for step 5.
 In Claude's connectors directory, they add the one their team uses and sign in as themselves. CS Agent only reads from it.
 
 - **Health, renewals and open work:** Gainsight, HubSpot
-- **Account names for now:** Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify
+- **Account names and health:** Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify
+
+On the page, CS Agent asks them once to confirm two fields: the one that names their accounts, and the one that holds their health score. Health is always shown exactly as that system has it.
 
 Some need an admin first: HubSpot may need Super Admin approval, and Gainsight needs Run Query turned on for their user. If theirs isn't listed, CS Agent still works from mail and calendar, without account ranking.
 
