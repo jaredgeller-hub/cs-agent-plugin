@@ -44,12 +44,12 @@ If their support team uses Zendesk or Intercom, they can add that connector in C
 
 In Claude's connectors directory, they add the one their team uses and sign in as themselves. CS Agent only reads from it.
 
-- **Health, renewals and open work:** Gainsight, HubSpot, Salesforce
-- **Account names and health:** Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify
+- **Health, renewals and open work:** Gainsight, HubSpot, Salesforce, Dynamics 365 (through the Microsoft Dataverse connector)
+- **Account names and health:** Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify, Close
 
 On the page, CS Agent asks them once to confirm two fields: the one that names their accounts, and the one that holds their health score. Health is always shown exactly as that system has it.
 
-Some need an admin first: HubSpot may need Super Admin approval, Gainsight needs Run Query turned on for their user, and Salesforce needs an admin to turn on Salesforce's MCP server for the org (API version 67 or later, with an External Client App that has the MCP scope). On Salesforce, CS Agent only uses the read-only call, so it never changes a record. If theirs isn't listed, CS Agent still works from mail and calendar, without account ranking.
+Some need an admin first: HubSpot may need Super Admin approval, Gainsight needs Run Query turned on for their user, and Salesforce needs an admin to turn on Salesforce's MCP server for the org (API version 67 or later, with an External Client App that has the MCP scope). On Salesforce, CS Agent only uses the read-only call, so it never changes a record. Dynamics 365 needs a Power Platform admin to allow the Dataverse MCP server for the environment, and CS Agent only runs SELECT queries there. If theirs isn't listed, CS Agent still works from mail and calendar, without account ranking.
 
 ## 4. Confirm their account field
 

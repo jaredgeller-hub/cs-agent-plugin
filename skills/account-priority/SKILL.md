@@ -88,4 +88,4 @@ The one-line focus for the day is, in order:
 
 These rules match CS Agent's open-source app, where they live in its signal detector, so a CSM moving between the app and Claude sees the same ranking.
 
-In Salesforce, the renewal date is the close date of the nearest open opportunity whose type or name says renewal. Other open opportunities, like new business or upsells, aren't renewals and add no points.
+In Salesforce, the renewal date is the close date of the nearest open opportunity whose type or name says renewal. Other open opportunities, like new business or upsells, aren't renewals and add no points. Dynamics 365 has no standard renewal type, so there only an open opportunity whose name says renewal counts.
