@@ -17,7 +17,7 @@ This plugin carries CS Agent's know-how into Claude. It has no server, no code a
 | `call-recap` | A recap, a CRM timeline entry and a follow-up email, drafted from a transcript or your notes |
 | `midday-check` | A short weekday look at the afternoon: what changed since the morning and what still needs you |
 | `end-of-day` | What you got done, what's still waiting, and where to start tomorrow |
-| `background-watch` | An hourly check that drafts a recap after each customer call from its Zoom or Google Meet transcript, and leaves nudges about new customer activity in mail, Slack, Teams, Drive, Zoom, your CRM and product usage |
+| `background-watch` | An hourly check that drafts a recap after each customer call from its Zoom, call recorder or Google Meet notes, and leaves nudges about new customer activity in mail, Slack, Teams, Drive, Zoom, your CRM and product usage |
 | `cs-agent-assistant` | Answers about your accounts in plain language, and drafts that wait for your approval |
 
 ## How it works through your day
@@ -31,7 +31,7 @@ Every run uses your own Claude usage. The hourly watch uses the most, and it doe
 - A paid Claude plan: Pro, Max, Ultra, Team or Enterprise
 - Gmail and Google Calendar, or Outlook mail and calendar through Microsoft 365 (a work or school account; your Microsoft admin approves the connector once)
 - Optional: Slack or Microsoft Teams
-- Optional, for automatic recaps: Zoom for Claude (meeting summary or Smart Recording on; your Zoom admin may need to approve the app) or Google Meet transcripts in Google Drive
+- Optional, for automatic recaps: Zoom for Claude (meeting summary or Smart Recording on; your Zoom admin may need to approve the app) a call recorder (Fathom, Fireflies, Granola, Otter.ai or Read AI), or Google Meet transcripts in Google Drive
 - Optional: Zendesk or Intercom, to see each account's open support tickets (read-only)
 - Optional: Pendo or PostHog, to see 30 days of product usage on each account (read-only; never part of health, but a big drop raises an account's priority)
 - Optional: your CRM or CS platform in Claude's connectors directory. All of them show health from your own health field. Gainsight, HubSpot, Salesforce and Dynamics 365 also show renewals and open work (CTAs, tickets or cases). Pipedrive, Attio, Affinity, Day AI, Nutshell, Zoho CRM, Vitally, Clarify and Close show account names and health for now.

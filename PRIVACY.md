@@ -16,7 +16,7 @@ When you use CS Agent, Claude reads data through the connectors you have added t
 - your CRM or customer success platform, if you connect one
 - Slack or Microsoft Teams messages that mention you or your accounts, if you connect them
 - files in Google Drive that name your accounts, if you connect it
-- meeting transcripts and summaries, if you connect Zoom or a tool that stores them
+- meeting transcripts and summaries, if you connect Zoom, a call recorder such as Fathom or Fireflies, or another tool that stores them
 - product usage for your accounts, if you connect Pendo or PostHog
 - open support tickets for your accounts, if you connect Zendesk or Intercom
 

@@ -72,7 +72,7 @@ CS Agent works through the day with four scheduled tasks. Offer them one at a ti
 
 Ask what times they want, then propose each task with its prompt, filling in their copy's link. They click **Schedule** to turn each one on. You can't schedule them for them. If no Schedule option appears, scheduled tasks may be off for their organization (see step 1), or their app may not support them yet. They can still ask "Brief me", "Midday check", "Wrap up my day" or "Prep me for my next call" any time.
 
-Scheduled tasks in the cloud run at most once an hour, so a recap or nudge can arrive up to an hour after the event. Automatic recaps need Zoom (with meeting summaries or cloud recording on) or Google Meet transcripts saved to Drive. While their page is open, CS Agent also offers a prep before each customer call and a recap right after it, at the times they set under Settings, Your day.
+Scheduled tasks in the cloud run at most once an hour, so a recap or nudge can arrive up to an hour after the event. Automatic recaps need Zoom (with meeting summaries or cloud recording on), a call recorder (Fathom, Fireflies, Granola, Otter.ai or Read AI, picked on the page under Settings, Call notes) or Google Meet transcripts saved to Drive. Gong's connector answers questions about accounts but doesn't hand over a single call's notes, so it isn't used for recaps. While their page is open, CS Agent also offers a prep before each customer call and a recap right after it, at the times they set under Settings, Your day.
 
 Each run's output shows on their page after its first run. If it doesn't, it still appears in the scheduled task's own results.
 

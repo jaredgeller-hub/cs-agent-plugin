@@ -1,6 +1,6 @@
 ---
 name: background-watch
-description: CS Agent's hourly background run. Drafts a recap for each customer call that ended since the last run, from its Zoom or Google Meet transcript, and leaves short nudges about new customer activity in mail, Slack, Teams, Drive, Zoom, the CRM and product usage. Saves both to the CSM's copy of the CS Agent page for review. Use for the hourly scheduled watch task, or when the CSM asks what changed since they last looked. Read-only apart from the page.
+description: CS Agent's hourly background run. Drafts a recap for each customer call that ended since the last run, from its Zoom, call recorder or Google Meet notes, and leaves short nudges about new customer activity in mail, Slack, Teams, Drive, Zoom, the CRM and product usage. Saves both to the CSM's copy of the CS Agent page for review. Use for the hourly scheduled watch task, or when the CSM asks what changed since they last looked. Read-only apart from the page.
 ---
 
 # Background watch
@@ -26,6 +26,7 @@ Read the two page documents first (see "Saving to the CS Agent page"). Look only
 1. From the CSM's calendar, find customer calls that ended in that window. A customer call has a guest from outside the CSM's company, or an account of theirs on it.
 2. For each, look for its transcript or meeting summary:
    - **Zoom**, if connected (Zoom for Claude): use the meeting ID in the calendar invite's Zoom link if there is one, or find the meeting with `search_meetings` by its time and title. Then read its AI summary, next steps and transcript with `get_meeting_assets`, or the recording's transcript with `get_recording_resource`. Only meetings the CSM hosted or that were shared with them. If Zoom has no notes yet, try again on the next run, up to 4 hours after the call.
+   - **A call recorder**, if the CSM uses one instead and has connected it: Fathom (`list_meetings`, then `get_meeting_summary` and `get_meeting_transcript`), Fireflies (`fireflies_get_transcripts`, then `fireflies_get_summary` and `fireflies_get_transcript`), Granola (`search_meetings`, then `get_meetings` and `get_meeting_transcript`), Otter.ai (`search`, then `fetch`) or Read AI (`list_meetings`, then `get_meeting_by_id`). Find the recording by the call's start time and title, and read only that one. Same retry rule as Zoom.
    - **Google Drive**, if connected: Google Meet saves a transcript as a doc named after the meeting, in the meeting organizer's Drive. Match it by title and date.
    - **Microsoft Teams**, if connected and it offers the transcript.
 3. If there's no transcript yet, skip the call. A later run picks it up, up to 3 hours after the call ends. After that, the page asks the CSM for notes instead.
@@ -60,7 +61,7 @@ Recaps document:
 
 ```json
 {"k":"sched","kind":"recaps","at":"<now, ISO 8601 UTC>","by":"CS Agent background watch",
- "items":[{"id":"<zoom:meeting id, or drive:file id>","meeting":"<call title>","when":"<end time, like 10:40 AM>",
+ "items":[{"id":"<zoom:meeting id, recorder:recording id, or drive:file id>","meeting":"<call title>","when":"<end time, like 10:40 AM>",
    "account":"<account name exactly as in the CRM, or empty>","recap":"<Recap section>","timeline":"<Timeline entry section>",
    "email":{"to":"<one email address, or empty>","subject":"<subject>","body":"<Follow-up email>"}}]}
 ```
