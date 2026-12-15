@@ -86,7 +86,7 @@ Full privacy policy: [PRIVACY.md](PRIVACY.md).
 
 The plugin is free under the [MIT License](LICENSE). Jared Geller is its author.
 
-The self-hosted CS Agent app is a separate project under the PolyForm Small Business license. For a commercial license to self-host it, contact hello@alwaison.com.
+The self-hosted CS Agent app is a separate project under the PolyForm Small Business license. For a commercial license to self-host it, contact hello@jared-geller.com.
 
 ## Questions and issues
 
