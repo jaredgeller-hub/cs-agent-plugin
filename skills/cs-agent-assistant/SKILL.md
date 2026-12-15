@@ -17,6 +17,13 @@ A CSM sees only the accounts assigned to them, and never picks them from a list.
 
 If you can't confirm who the CSM is, or the records don't carry the confirmed field, show no accounts and say why. Showing nothing is better than showing someone else's book. A team lead with wide CRM access still sees only accounts where the field names them, unless they ask about a specific other account by name.
 
+## Which skill to use
+
+- "Prep me", or what to know before a call: the call-prep skill.
+- A recap, timeline entry or follow-up after a call: the call-recap skill.
+- "Brief me": the morning-digest skill. "Midday check" or the rest of today: the midday-check skill. "Wrap up my day": the end-of-day skill.
+- What changed since they last looked: the background-watch skill's nudges, from their CS Agent page if it has them.
+
 ## Answering
 
 - Lead with the answer, then up to four short lines.

@@ -9,7 +9,7 @@
     {
       "name": "cs-agent",
       "source": "./",
-      "description": "A customer success assistant, by a CSM for CSMs. Ranks your accounts, writes your morning digest and drafts call recaps. It drafts. You approve. Always."
+      "description": "A customer success assistant, by a CSM for CSMs. Ranks your accounts, preps you for calls, drafts call recaps, and checks in morning, midday and end of day. It drafts. You approve. Always."
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: cs-agent-setup
-description: "Walks a new CSM through setting up CS Agent in Claude, one step at a time: their own copy of the CS Agent page, their connectors, their account field and their weekday morning digest. Use when someone asks to set up, install, start or get going with CS Agent."
+description: "Walks a new CSM through setting up CS Agent in Claude, one step at a time: their own copy of the CS Agent page, their connectors, their account field and their scheduled runs (morning digest, midday check, end-of-day summary and hourly background watch). Use when someone asks to set up, install, start or get going with CS Agent."
 ---
 
 # Set up CS Agent
@@ -55,15 +55,24 @@ On their copy of the page, under Connections, they pick their CRM. CS Agent find
 
 If the page shows no accounts, the field or the user match is wrong. They can change the field on the page, or ask their CRM admin to assign their accounts.
 
-## 5. Schedule the weekday morning digest
+## 5. Schedule CS Agent's runs
 
-Ask what time they want it. The default is 8:00 AM on weekdays, in their own time zone. Then propose a scheduled task with this prompt, filling in their copy's link:
+CS Agent works through the day with four scheduled tasks. Offer them one at a time, each in the CSM's own time zone, and say what each one costs: every run uses their own Claude usage, and the hourly watch is the biggest.
 
-> Run the CS Agent morning digest using the cs-agent morning-digest skill. Save it to my CS Agent page: <link to their copy>. Only read my mail, calendar and CRM. Never send, draft or change anything.
+1. **Morning digest**, weekdays at 8:00 AM:
+   > Run the CS Agent morning digest using the cs-agent morning-digest skill. Save it to my CS Agent page: <link to their copy>. Only read my mail, calendar and CRM. Never send, draft or change anything.
+2. **Midday check**, weekdays at 12:30 PM:
+   > Run the CS Agent midday check using the cs-agent midday-check skill. Save it to my CS Agent page: <link to their copy>. Only read my mail, calendar, chat and CRM. Never send, draft or change anything.
+3. **End-of-day summary**, weekdays at 5:00 PM:
+   > Run the CS Agent end-of-day summary using the cs-agent end-of-day skill. Save it to my CS Agent page: <link to their copy>. Only read my mail, calendar and CRM. Never send, draft or change anything.
+4. **Background watch**, every hour (it does nothing outside weekdays 7 AM to 7 PM):
+   > Run the CS Agent background watch using the cs-agent background-watch skill. Save recaps and nudges to my CS Agent page: <link to their copy>. Only read my mail, calendar, chat, Drive, Zoom, CRM and usage app. Never send, post, draft or change anything outside the page.
 
-They click **Schedule** to turn it on. You can't schedule it for them. If no Schedule option appears, scheduled tasks may be off for their organization (see step 1), or their app may not support them yet; they can still ask "Brief me" any morning.
+Ask what times they want, then propose each task with its prompt, filling in their copy's link. They click **Schedule** to turn each one on. You can't schedule them for them. If no Schedule option appears, scheduled tasks may be off for their organization (see step 1), or their app may not support them yet. They can still ask "Brief me", "Midday check", "Wrap up my day" or "Prep me for my next call" any time.
 
-The first digest shows on their page after the first run. If it doesn't, the digest still appears in the scheduled task's own results.
+Scheduled tasks in the cloud run at most once an hour, so a recap or nudge can arrive up to an hour after the event. Automatic recaps need Zoom (with meeting summaries or cloud recording on) or Google Meet transcripts saved to Drive. While their page is open, CS Agent also offers a prep before each customer call and a recap right after it, at the times they set under Settings, Your day.
+
+Each run's output shows on their page after its first run. If it doesn't, it still appears in the scheduled task's own results.
 
 ## 6. Done
 
@@ -72,5 +81,6 @@ Tell them what's set up, in two or three lines, and give them three things to tr
 - "Which of my accounts need me most this week, and why?"
 - "What's overdue across my accounts?"
 - "Write a recap of my last call from this transcript."
+- "Prep me for my next customer call."
 
 Remind them once: CS Agent drafts, and nothing goes out until they approve it.

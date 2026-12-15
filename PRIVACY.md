@@ -14,7 +14,12 @@ When you use CS Agent, Claude reads data through the connectors you have added t
 
 - your mail and calendar
 - your CRM or customer success platform, if you connect one
-- meeting transcripts, if you connect a tool that stores them
+- Slack or Microsoft Teams messages that mention you or your accounts, if you connect them
+- files in Google Drive that name your accounts, if you connect it
+- meeting transcripts and summaries, if you connect Zoom or a tool that stores them
+- product usage for your accounts, if you connect Pendo or PostHog
+
+The scheduled tasks you turn on (morning digest, midday check, end-of-day summary and background watch) read the same sources, on the schedule you choose, and save what they write only to your own copy of the CS Agent page.
 
 CS Agent only works with the accounts assigned to you in your CRM. If it can't confirm which accounts are yours, it shows none.
 
