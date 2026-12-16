@@ -90,6 +90,10 @@ The plugin is free under the [MIT License](LICENSE). Jared Geller is its author.
 
 The self-hosted CS Agent app is a separate project under the PolyForm Small Business license. For a commercial license to self-host it, contact hello@jared-geller.com.
 
-## Questions and issues
+## Report an issue or request a feature
 
-Open an issue in this repository.
+CS Agent is a side project, built by a CSM for CSMs. If something breaks or you'd like it to do more, tell me with this short form, no sign-in needed:
+
+**[Report an issue or request a feature](https://docs.google.com/forms/d/1GQhMZa58_Hof55yTPE_CaF8QIMDwlYI76I4uS-xJy1U/viewform)**
+
+I look at every report as soon as I can, but there's no set timeline for fixes. Problems that many people run into move to the top of the list. If the form doesn't work for you, email hello@jared-geller.com.
